@@ -17,9 +17,13 @@ Bigbands.me is a website setup to assist those who are looking for information a
 
 # Tools
 
+To create this website we used a variety of tools. First and foremost, GitHub is the service that hosts the code and publishes it to the web. Next, we utilized Slack, a communications hub for the developers of the website; extremely useful for tracking commits and coordination. Several developers used Notepad++ in order to write the html, css, and javascript codes. Other developers used PyCharm to write their code. Finally, Photoshop was used for graphical editing of several of the images that are used in the website.
+
 ---
 
 # Hosting
+
+Our website is hosted on GitHub Pages. The domain url, "bigbands.me", is a domain provided by Namecheap and used as the cover for the GitHub Pages url. To accomplish this, it was necessary to create a CNAME file in the repository that contained the text: bigbands.me . By doing so, GitHub Pages used that file and its contents to apply the custom url.
 
 ---
 
