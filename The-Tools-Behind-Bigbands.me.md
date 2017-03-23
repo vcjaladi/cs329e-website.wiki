@@ -16,6 +16,12 @@ To write code for the website, several developers used Notepad++. The software m
 
 ---
 
+## Sublime Text 3 
+
+Another tool for writing the code for this website is Sublime 3. They have an extensive list of usable languages, as well as automatic color-coding of different types of code within each language.
+
+---
+
 ## PyCharm  
 
 Other developers used PyCharm to write their code. This software also makes writing code much more efficient than just a simple text editor.
