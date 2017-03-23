@@ -1,4 +1,4 @@
-Bigbands.me is a website set up to assist those who are looking for information about the who, what, and where of music shows. If you want to know where a certain band or artist has played before, you can simply pull up their page and look at all the past venues that they have performed at. Similarly, if you have a venue in mind, you can pull up all the past artists that have performed at that venue.
+Bigbands.me is a website set up to assist those who are looking for information about the who, what, and where of music shows. If you want to know where a certain band or artist has played before, you can simply pull up their page and look at all the past venues that they have performed at. Similarly, if you have a venue in mind, you can pull up all the past artists that have performed at that venue. Therefore, Bigbands.me is designed to solve the problem of not knowing which artists have played at some venues and what they have played at those venues.
 
 ---
 
