@@ -27,7 +27,7 @@ Varun Jaladi is a ....
 
 # Justin Meunier  
 
-Justin Meunier is a ....
+Justin Meunier is a Computational Biology major at the College of Natural Sciences. He is pursuing certificates in Computing and Scientific Computation. 
 
 ---
 
