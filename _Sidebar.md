@@ -1,0 +1,5 @@
+[Ryan Xu](https://github.com/vcjaladi/vcjaladi.github.io/wiki/The-Team#ryan-xu)
+[Romit Barua](https://github.com/vcjaladi/vcjaladi.github.io/wiki/The-Team#romit-barua)
+[Varun Jaladi](https://github.com/vcjaladi/vcjaladi.github.io/wiki/The-Team#varun-jaladi)
+[Justin Meunier](https://github.com/vcjaladi/vcjaladi.github.io/wiki/The-Team#justin-meunier)
+[Tanner Mierl](https://github.com/vcjaladi/vcjaladi.github.io/wiki/The-Team#tanner-mierl)
