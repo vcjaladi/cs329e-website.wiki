@@ -9,7 +9,7 @@ We are team Big Bands. Our members include:
 
 # Ryan Xu  
 
-Ryan Xu is a ....
+Ryan Xu is a senior Management Information Systems major. This is his final class in the Elements Certificate.
 
 ---
 
