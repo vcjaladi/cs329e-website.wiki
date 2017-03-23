@@ -22,6 +22,7 @@ Romit Barua is a senior Finance major. He is also pursuing a minor in Economics 
 # Varun Jaladi  
 
 Varun Jaladi is a junior Economics Major. He is also pursuing certificates in Business and Computer Science.
+
 ---
 
 # Justin Meunier  
