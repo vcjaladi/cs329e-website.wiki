@@ -15,7 +15,7 @@ Ryan Xu is a senior Management Information Systems major. This is his final clas
 
 # Romit Barua  
 
-Romit Barua is a ....
+Romit Barua is a senior Finance major. He is also pursuing a minor in Economics and the Elements Certificate. 
 
 ---
 
