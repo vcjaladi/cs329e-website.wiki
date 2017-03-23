@@ -22,6 +22,6 @@ The Venues Page is a place on the website where users can navigate to the many d
 
 ## Sets Page  
 
-The Sets Page is a place on the website where users can navigate to the many different sets that we have on file. Users are also capable of navigating to the artist and venue corresponding to each set, directly from this page. In addition, on this page information such as the song list, date performed, and video of the performance for each set is provided. The song lists can be displayed by clicking the "Show Setlist" button for each Song List. The Song Lists are hidden using CSS until the Javascript button is clicked to display the Song List. Viewing another next Song List hides the previously opened Song List. 
+The Sets Page is a place on the website where users can navigate to the many different sets that we have on file. Users are also capable of navigating to the artist and venue corresponding to each set, directly from this page. In addition, on this page information such as the song list, date performed, and video of the performance for each set is provided. The song lists can be displayed by clicking the "Show Setlist" button for each song list. The song lists are hidden using CSS until the Javascript button is clicked to display the song list. Viewing another next song list hides the previously opened song list. 
 
 ---
