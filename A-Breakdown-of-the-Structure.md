@@ -4,7 +4,7 @@ Bigbands.me is comprised of five different "main pages": Home, Artists, Venues, 
 
 ## Home Page  
 
-The Home Page is simply the front page of the website. It welcomes the user and provides the links necessary to navigate to the information that the user wants to obtain.
+The Home Page is simply the front page of the website. It welcomes the user and provides the links necessary to navigate to the information that the user wants to obtain. The Home Page also displays the Big Bands featured artist. The featured artist section displays a short segment of the artist's biography, their live Twitter feed, and a featured music video.
 
 ---
 
