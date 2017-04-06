@@ -27,7 +27,7 @@ Varun Jaladi is a junior Economics Major. He is also pursuing certificates in Bu
 
 # Justin Meunier  
 
-Justin Meunier is a Computational Biology major at the College of Natural Sciences. He is pursuing certificates in Computing and Scientific Computation. 
+Justin Meunier is a Computational Biology major at the College of Natural Sciences. He is pursuing certificates in Computing and Scientific Computation & Data Sciences. He is a transfer student from The University of Texas at San Antonio and his hobbies include bass guitar and film appreciation. 
 
 ---
 
