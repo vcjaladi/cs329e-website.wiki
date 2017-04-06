@@ -33,6 +33,6 @@ Justin Meunier is a Computational Biology major at the College of Natural Scienc
 
 # Tanner Mierl  
 
-Tanner Mierl is a Quantitative Finance Major at the McCombs School of Business. He is also pursuing a Mathematics Minor and a Certificate in Computer Science.
+Tanner Mierl is a Quantitative Finance Major at the McCombs School of Business. He is also pursuing a Mathematics Minor and a Certificate in Computer Science. He grew up in Austin, Texas, and some of his favorite activities are fishing, painting, baseball and sailing.
 
 ---
