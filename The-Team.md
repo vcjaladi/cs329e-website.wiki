@@ -21,7 +21,7 @@ Romit Barua is a senior Finance major. He is also pursuing a minor in Economics 
 
 # Varun Jaladi  
 
-Varun Jaladi is a junior Economics Major. He is also pursuing certificates in Business and Computer Science.
+Varun Jaladi is a junior Economics Major. He is also pursuing the Business Foundations Program certificate from the McCombs school of business, and the Elements of Computing certificate from the computer science department. In his spare time he enjoys listening to music and playing basketball.
 
 ---
 
