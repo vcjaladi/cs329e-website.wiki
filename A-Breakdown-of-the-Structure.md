@@ -27,3 +27,5 @@ The Sets Page is a place on the website where users can navigate to the many dif
 ---
 
 ## About Page
+
+The About Page is a place on the website where users can learn more about the team behind Big Bands. All five developers are listed, with their images portrayed to help become more familiar with them. A short description is given for each developer which describes their background, interests, and accomplishments. Furthermore, the user can learn what each developer is in charge of, in terms of the website. Lastly, users can see the number of commits each developer has done, as well as the tools the the developer have used for the website.
