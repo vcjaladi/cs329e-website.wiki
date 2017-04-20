@@ -101,6 +101,7 @@ In Project 3:
 1. Navigate to the model sets page and each set page	
 2. Embed the corresponding Youtube video.	
 3. Inject a Javascript function that makes the video appear on button click.	
+
 In Project 4, the buttons stopped working after installing DataTables. To fix:	
 1. Identify the tags that corresponded to the original Javascript button	
 2. Edit the tag to be compatible to DataTables Javascript buttons.	
