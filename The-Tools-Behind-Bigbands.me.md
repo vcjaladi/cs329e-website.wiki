@@ -1,3 +1,9 @@
+# Front-end  
+
+# Back-end  
+
+# Embedded-media Services  
+
 ## GitHub  
 
 GitHub is the primary tool that was employed for Bigbands.me. The development team used it to coordinate modifications to the code as well as to host the website itself. GitHub was also used to host this wiki.
